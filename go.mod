@@ -8,7 +8,7 @@ require (
 	github.com/makerdao/vulcanizedb v0.1.2
 	github.com/onsi/ginkgo v1.14.1
 	github.com/onsi/gomega v1.10.2
-	github.com/sirupsen/logrus v1.7.0
+	github.com/sirupsen/logrus v1.8.3
 	github.com/spf13/viper v1.7.1
 )
 
